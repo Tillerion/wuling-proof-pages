@@ -7,19 +7,6 @@ window.wulingCatalog = {
   },
   "items": [
     {
-      "id": "b",
-      "pub": 1798000833987,
-      "type": "post",
-      "title": "Fixture b",
-      "body": "Approved B",
-      "tag": "",
-      "cover": "pixel",
-      "alt": "测试图",
-      "url": "",
-      "rank": 0,
-      "poster": "pixel"
-    },
-    {
       "id": "a",
       "pub": 1798000833074,
       "type": "essay",
@@ -33,16 +20,7 @@ window.wulingCatalog = {
       "poster": ""
     }
   ],
-  "media": [
-    [
-      "pixel",
-      "",
-      "content/u-c90cff659645a312a28804965f3dbc34061338f7234ff5d6ddb2c57e9eadec15.webp",
-      "content/u-c90cff659645a312a28804965f3dbc34061338f7234ff5d6ddb2c57e9eadec15.webp",
-      1,
-      1
-    ]
-  ],
+  "media": [],
   "columns": [
     {
       "pin": "",
